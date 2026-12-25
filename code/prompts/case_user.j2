@@ -1,0 +1,14 @@
+Audit Request:
+- case_id: {{ case_id }}
+- campaign_id: {{ campaign_id }}
+- as_of: {{ as_of }}
+- decision_deadline: {{ decision_deadline or "none" }}
+- budget_usd: {{ budget_usd }}
+- objective: {{ objective }} (success_event: {{ success_event }})
+- secondary_limit: {{ secondary_metric }} {{ secondary_operator }} {{ secondary_limit_pct }}%
+
+<untrusted_data>
+{{ question }}
+</untrusted_data>
+
+Call the relevant read tools in parallel first, then call `submit_campaign_plan`.

@@ -1,0 +1,10 @@
+.env
+*.env
+__pycache__/
+*.pyc
+code/.cache/
+.orchestrate-eval/
+
+# HackerRank Orchestrate evaluator
+orchestrate_eval_report.md
+orchestrate_eval_scores.json
