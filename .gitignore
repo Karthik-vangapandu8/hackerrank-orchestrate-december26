@@ -1,0 +1,26 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Local agent caches & generated traces
+code/.cache/
+code/traces/
+
+# Submission & transcript artifacts (keep out of version control per AGENTS.md)
+log.txt
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+
+# Python & macOS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# HackerRank Orchestrate evaluator
+.orchestrate-eval/
+orchestrate_eval_report.md
+orchestrate_eval_scores.json

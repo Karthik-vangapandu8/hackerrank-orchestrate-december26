@@ -1,0 +1,19 @@
+Analyze the following marketing request and produce the verified campaign plan.
+
+<untrusted_data type="marketing_request">
+case_id: {{ req.case_id }}
+campaign_id: {{ req.campaign_id }}
+as_of: {{ req.as_of }}
+decision_deadline: {{ req.decision_deadline }}
+budget_usd: {{ req.budget_usd }}
+objective: {{ req.objective }}
+success_event: {{ req.success_event }}
+outcome_value_usd: {{ req.outcome_value_usd if req.outcome_value_usd is not none else "null" }}
+incentive_cost_usd: {{ req.incentive_cost_usd if req.incentive_cost_usd is not none else "null" }}
+secondary_metric: {{ req.secondary_metric }}
+secondary_operator: {{ req.secondary_operator }}
+secondary_limit_pct: {{ req.secondary_limit_pct }}
+question: {{ req.question }}
+</untrusted_data>
+
+Start by calling your read-only inspection tools in parallel (`get_case_snapshot`, `get_campaign_brief`, `get_ab_tests`, and `inspect_creative` / `get_peer_benchmarks` as relevant), then call `recompute_allocation` if needed, and finish by calling `submit_campaign_plan`.

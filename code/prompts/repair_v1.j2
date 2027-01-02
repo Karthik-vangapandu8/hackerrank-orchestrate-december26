@@ -1,0 +1,7 @@
+Your previous `submit_campaign_plan` call failed deterministic verification with the following errors:
+
+{% for err in errors -%}
+- {{ err }}
+{% endfor %}
+
+Fix ONLY these issues (call `recompute_allocation` first if allocation inputs changed) and call `submit_campaign_plan` again with the corrected plan.
